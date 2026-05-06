@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.eggs/
+*.egg-info/
+
+# Local Claude Code settings
+.claude/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Live paper-trading state (per-machine, contains private trade history)
+data/
+
+# Backtest artifacts (generated, large)
+results/
